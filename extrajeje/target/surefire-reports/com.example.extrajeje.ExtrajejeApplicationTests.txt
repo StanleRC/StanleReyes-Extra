@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.extrajeje.ExtrajejeApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.929 s -- in com.example.extrajeje.ExtrajejeApplicationTests
